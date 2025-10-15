@@ -1,0 +1,24 @@
+package patrones.creacional.factory;
+
+/**
+ * Clase base abstracta para el patrón Factory
+ */
+public abstract class Producto {
+    protected String nombre;
+    protected double precio;
+
+    public Producto(String nombre, double precio) {
+        this.nombre = nombre;
+        this.precio = precio;
+    }
+
+    public abstract void mostrarInfo();
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public double getPrecio() {
+        return precio;
+    }
+}
